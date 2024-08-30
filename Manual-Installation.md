@@ -11,23 +11,21 @@ Clone (requires `git` installed):
 
 4. Navigate to Sh00t directory on your Terminal: `cd sh00t`
 
-5. Install virtualenv for the user: `python3 -m pip install virtualenv --user`
+5. Create a new Py3 virtual environment `python3 -m venv env`
 
-6. Create a new Py3 virtual environment `python3 -m virtualenv env -p python3`
+6. Activate virtual environment: `source env/bin/activate`
 
-7. Activate virtual environment: `source env/bin/activate`
+7. Install the dependencies: `pip install -r requirements.txt`
 
-8. Install the dependencies: `pip install -r requirements.txt`
+8. Create db definitions: `python3 manage.py makemigrations`
 
-9. Create db definitions: `python3 manage.py makemigrations`
+9. Set up database:`python3 manage.py migrate`
 
-10. Set up database:`python3 manage.py migrate`
+10. Create a user account, follow the UI: `python3 manage.py createsuperuser`
 
-11. Create a user account, follow the UI: `python3 manage.py createsuperuser`
+11. Load default OWASP & WAHH Methodologies: `python3 reset.py first_timer`
 
-12. Load default OWASP & WAHH Methodologies: `python3 reset.py first_timer`
-
-13. Start the server `python3 manage.py runserver`
+12. Start the server `python3 manage.py runserver`
 
 ### Start Sh00t later
 1. Navigate Sh00t (outer directory): `cd sh00t`
